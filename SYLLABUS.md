@@ -1,6 +1,6 @@
-# dtsc330_26
+# dtsc330_27
 
-A repository of course materials for Duquesne University's Data Science 330 course, 2026.
+A repository of course materials for Duquesne University's Data Science 330 course, 2027.
 
 In this class, we are a data science team with expectations to match. You are welcome to ask others for help, but at the same time are required to do your own work.
 
@@ -32,7 +32,7 @@ If you are concerned about the final exam, you are welcome to meet with me to do
 
 ## Performance Review
 
-Feb 23 - Mar 14
+Feb 17 - Feb 26
 
 You can schedule the 1:1 15 minute Performance Review any time in those two weeks. To prepare for the review, please do the following:
 
@@ -116,7 +116,7 @@ You may have noticed that you've been sent a slack invite. This is never require
 
 # Schedule
 
-## Week 1 - Jan 12
+## Week 1 - Jan 13
 
 - Discuss everyone's backgrounds
 - Discuss each student's desired outcomes from the course
@@ -145,13 +145,13 @@ You may have noticed that you've been sent a slack invite. This is never require
   - ChatGPT, quickly
 - Discuss features and labels
 
-Homework 1 due Jan 25:
+Homework 1 due Jan 19:
 
 - Set up Github account, add at least one repository with documentation
 - Email the link to your account to me
 - Set up VSCode locally
 
-## Week 2 - Jan 26
+## Week 2 - Jan 20
 
 Dataset for Grants: https://reporter.nih.gov/exporter
 Dataset for Articles: https://ftp.ncbi.nlm.nih.gov/pubmed/updatefiles/
@@ -174,7 +174,7 @@ Dataset for Articles: https://ftp.ncbi.nlm.nih.gov/pubmed/updatefiles/
 - Grants data reading class
 - Articles reading class
 
-Homework 2 due Feb 1:
+Homework 2 due Jan 26:
 
 - How do you fill in the missing dates from the grants data?
 - PI_NAMEs contains multiple names. We can only connect individual people. Can you make it so that we can get "grantees"?
@@ -182,7 +182,7 @@ Homework 2 due Feb 1:
 
 Add your thinking to your README.md file in a section titled `## Homework 2`.
 
-## Week 3 - Feb 2
+## Week 3 - Jan 27
 
 Sign up for the Grefenstette Hackathon! https://www.duq.edu/research/centers-and-institutes/grefenstette-center/hacking4humanity.php
 
@@ -209,7 +209,7 @@ Dataset: https://physionet.org/content/sleep-accel/1.0.0/labels/#files-panel
   - Parameters
   - Complexity
 
-Homework 3 due Feb 8
+Homework 3 due Feb 2
 
 - Create the best possible classifier of sleep from acceleration and heart rate
   - If we have not finished the associated readers by the end of class, you will have to complete these readers yourself
@@ -220,7 +220,7 @@ Homework 3 due Feb 8
   1. Any transformations to the raw data should be done in the reader
 - As before, please add a short description to your README that returns the performance of your model and no more than one paragraph on why you chose the features you did
 
-## Week 4 - Feb 9
+## Week 4 - Feb 3
 
 - Discuss Homework 3
   - How did you let the algorithm understand "baseline"?
@@ -267,7 +267,7 @@ Homework 4:
     - Training data requirements
     - Anything else that's interesting
 
-## Week 5 - Feb 16
+## Week 5 - Feb 10
 
 NOTE: Installing fasttext on python 3.12 or higher requires a workaround:
 
@@ -307,7 +307,7 @@ Homework 5:
     - You cannot propose a solution that compares every entry in phone book 1 to every entry in phone book 2.
 
 
-## Week 6 - Feb 23
+## Week 6 - Feb 17
 
 
 - How to create training data
@@ -327,13 +327,11 @@ The "blocking" problem
 - Blocking problem and nearest neighbor indices
 - Combine together to create a tool to classify the two datasets
 
-Homework 6 due _this friday_, Feb 27:
+Homework 6 due _this friday_, Feb 19:
 - Set up Performance Review. 
 - Create a new repository. You should come up with your own names for any files and copy in the entity resolution project as it exists right now. Add a README. This should be structured EXACTLY as laid out in the README, except with unique names. This is a repository to show off your coding skill.
 
-# Spring Break
-
-## Week 7 - Mar 9
+## Week 7 - Feb 24
 
 - Download Beekeeper Studio: https://www.beekeeperstudio.io/
 
@@ -364,7 +362,9 @@ Homework 7:
 - Create bridge table
 - Add a function to insert data from Articles and Grants into the database via SQLAlchemy and Pandas
 
-## Week 8 - Mar 16
+# Spring Break
+
+## Week 8 - Mar 10
 
 - We will go through people's tables. You will be asked to come up and write the table creation statement on the board.
 
@@ -421,7 +421,7 @@ Homework 8: NO LLMs ARE ACCEPTABLE.
 - The output should be either paragraphs or a bulleted list. 
 - If I believe that you've used an LLM to write this, 1. you are wasting an opportunity and 2. I will ask you to explain entity resolution directly to me in greater depth. If you cannot answer to my satisfaction, the homework will be marked uncompleted and will directly affect your grade.
 
-## Week 9 - Mar 23
+## Week 9 - Mar 17
 
 - Review Homework 8-- each person describes a week
 - Use everything we learned to finish entity resolution
@@ -446,7 +446,7 @@ Homework 9:
 - Create a neural network via https://teachablemachine.withgoogle.com/
   - In your class repository, add one paragraph discussing the training data, the quality of the output, and why you think that a classifier like this can perform well with only a small number of training examples
 
-## Week 10 - Mar 30
+## Week 10 - Mar 24
 
 - Introduction to neural networks
   - What is their power?
@@ -468,7 +468,7 @@ Homework 10:
   - This should be a new repository
   - Your training/testing data must differ from his in at least one way
 
-## Week 11 - Apr 7
+## Week 11 - Mar 31
 
 - Start with a problem. Given all of the data science tools we've had up to today, how do you solve this?
 - Here is a set of tunnels through which water can pass. Water can only move at the same level or from top to bottom. Water will pass along a ledge into all adjacent tunnel entrances.
@@ -560,7 +560,7 @@ Homework 11:
   - Why notes? It improves memory formation and allows me to see how well you understand the ideas.
   - Why is watching a movie actually homework? We will cover this in class both before and after, but transformers are sufficiently complex that it is worth seeing them multiple times.
 
-## Week 12 - Apr 13
+## Week 12 - Apr 7
 
 Problem (45 mins):
 - Using any tool(s) you've seen in this class, create a study guide from this document, SYLLABUS.md.
@@ -583,7 +583,7 @@ Create a classifier to predict spam.
 - You are welcome to use Generative AI to create any new features.
 
 
-## Week 13 - Apr 20
+## Week 13 - Apr 14
 
 Problem (20 mins):
 - Using ONLY the search engine duckduckgo.com, NO Gen AI suggestions, and Colab, identify the contents of the mystery image (analyze/mystering-image.jpg) using YOLO. YOLO is the top-of-the-line object detection framework.
@@ -606,7 +606,7 @@ Homework 13: Solve Search
   - https://jalammar.github.io/illustrated-transformer/
   - Check out the example code in this repository in tf_layers.
 
-## Week 14 - Apr 27
+## Week 14 - Apr 21
 
 - Review the entire semester
 - AWS

@@ -24,12 +24,12 @@ programming
 │   └─── scripts
 │       │    some_script.py
 │
-└─── dtsc330_25
+└─── dtsc330_26
 │   │    .gitignore
 │   │    README.md
 ```
 
-In VSCode, do NOT open `programming`. Instead, you should have a separate window for `dtsc330_27` and any other project, such as `dtsc330_27`.
+In VSCode, do NOT open `programming`. Instead, you should have a separate window for `dtsc330_27` and any other project, such as `dtsc330_26`.
 
 The new hip alternative to `pip` is called `poetry`. I would install it now, using
 
